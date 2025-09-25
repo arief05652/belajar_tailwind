@@ -1,0 +1,8 @@
+/* CUSTOM FONT FROM GOOGLE */
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double+Ink:wght@100..900&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+    --font-bitcount: "Bitcount Prop Double Ink", system-ui;
+}

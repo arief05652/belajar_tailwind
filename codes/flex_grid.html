@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FLEX & GRID</title>
+    <link rel="stylesheet" href="../tailwinds/output.css" />
+  </head>
+  <body class="bg-blue-500 p-2">
+    <!-- FLEX BASIS -->
+    <!-- 
+        untuk memberikan ukuran pada flex
+     -->
+    <h1 class="text-center">FLEX BASIS</h1>
+    <div class="flex flex-row gap-3 border-2 border-black p-3">
+      <div class="basis-36 bg-amber-300">1</div>
+      <div class="basis-52 bg-amber-300">1</div>
+    </div>
+
+    <!-- FLEX DIRECTION -->
+    <!-- 
+        untuk manipulasi direction flex
+     -->
+    <h1 class="m-2 text-center">FLEX DIRECTION</h1>
+    <div class="flex justify-center">
+      <div
+        class="flex h-50 w-80 flex-row-reverse justify-around gap-3 border-2 border-white p-2"
+      >
+        <div class="flex size-20 items-center justify-center bg-amber-300">
+          01
+        </div>
+        <div class="flex size-20 items-center justify-center bg-amber-300">
+          02
+        </div>
+        <div class="flex size-20 items-center justify-center bg-amber-300">
+          03
+        </div>
+      </div>
+    </div>
+
+    <!-- FLEX WRAP -->
+    <!-- 
+      untuk menurunkan element yang berlebihan 
+      1. flex-wrap
+      2. flex-nowrap
+      3. flex-wrap-reverse
+     -->
+    <h1 class="m-2 text-center">FLEX WRAP</h1>
+    <div class="flex justify-center">
+      <div
+        class="flex h-50 w-80 flex-wrap-reverse content-center justify-around gap-3 border-2 border-white p-2"
+      >
+        <div class="flex size-20 items-center justify-center bg-amber-300">
+          01
+        </div>
+        <div class="flex size-20 items-center justify-center bg-amber-300">
+          02
+        </div>
+        <div class="flex size-20 items-center justify-center bg-amber-300">
+          03
+        </div>
+        <div class="flex size-20 items-center justify-center bg-amber-300">
+          04
+        </div>
+      </div>
+    </div>
+
+    <!-- FLEX -->
+    <!-- 
+      1. flex-1: element bakal melar / mengecil gapeduli width
+      2. flex-initial: grownya ditentukan tapi bisa mengecil dan gabisa membesar dari yg ditentukan
+      3. flex-auto: mulai dari width yg ditentukan & bisa melar dan kecil
+      4. flex-none: ga bisa melar ukuran nya tetap dari yg ditentukan
+     -->
+    <h1 class="m-2 text-center">FLEX</h1>
+    <div class="mb-3 flex flex-col items-center">
+      <!-- Container Lebar -->
+      <div class="mb-6 flex w-[600px] gap-2 border-2 border-white p-2">
+        <div class="flex-1 bg-green-500 p-2 text-white">flex-1</div>
+        <div class="w-40 flex-initial bg-yellow-500 p-2">flex-initial</div>
+        <div class="w-40 flex-auto bg-purple-500 p-2 text-white">flex-auto</div>
+        <div class="w-40 flex-none bg-red-500 p-2 text-white">flex-none</div>
+      </div>
+
+      <!-- Container Sempit -->
+      <div class="flex w-[300px] gap-2 border-2 border-white p-2">
+        <div class="flex-1 bg-green-500 p-2 text-white">flex-1</div>
+        <div class="w-40 flex-initial bg-yellow-500 p-2">flex-initial</div>
+        <div class="w-40 flex-auto bg-purple-500 p-2 text-white">flex-auto</div>
+        <div class="w-40 flex-none bg-red-500 p-2 text-white">flex-none</div>
+      </div>
+    </div>
+
+    <!-- GROW & SHRINK -->
+    <!-- 
+      grow: untuk mengisi ruang kosong
+      shrink: untuk memberikan ruang
+     -->
+    <h1 class="text-center">GROW & SHRINK</h1>
+    <div class="mb-3 flex flex-col items-center">
+      <h2 class="bg-blue-300 px-2">Grow</h2>
+      <div class="mb-6 flex w-[600px] gap-2 border-2 border-white p-2">
+        <div class="shrink bg-green-500 p-2 text-white">biasa</div>
+        <div class="grow bg-yellow-500 p-2">grow</div>
+        <div class="shrink bg-purple-500 p-2 text-white">biasa</div>
+      </div>
+
+      <h2 class="bg-blue-300 px-2">Shrink</h2>
+      <div class="mb-6 flex w-[600px] grow gap-2 border-2 border-white p-2">
+        <div class="grow bg-green-500 p-2 text-white">biasa</div>
+        <div class="shrink bg-yellow-500 p-2">shrink</div>
+        <div class="grow bg-purple-500 p-2 text-white">biasa</div>
+      </div>
+    </div>
+
+    <!-- ORDER -->
+    <!-- 
+      order: untuk menyusun container dari terkecil ke besar
+     -->
+    <h1 class="text-center">ORDER</h1>
+    <div class="flex justify-center">
+      <div
+        class="mb-6 flex w-[600px] justify-around gap-2 border-2 border-white p-2"
+      >
+        <div class="order-2 w-32 bg-green-500 p-2 text-center text-white">
+          01
+        </div>
+        <div class="order-1 w-32 bg-yellow-500 p-2 text-center">02</div>
+        <div class="order-3 w-32 bg-purple-500 p-2 text-center text-white">
+          03
+        </div>
+      </div>
+    </div>
+
+    <!-- GRID KOLOM -->
+    <!-- 
+      note: untuk row sama aja caranya cuman tinggal ganti col -> rows
+      1. grid-cols-<jumlah kolon>
+      2. col-span-<jumlah kolom yg diambil>
+      3. grid-cols-subgrid: untuk membuat nested grid (versi col)
+      4. grid-rows-subgrid: untuk membuat nested grid (versi row)
+      5. col-start-<num>: kolom dimulainya
+      6. col-end-<num>: kolom selesainya (-1)
+    -->
+    <h1 class="text-center">GRID COLUMN</h1>
+    <div class="flex justify-center p-2">
+      <!-- ini pake grid flow dense untuk merapatkan grid yang sudah di geser2 -->
+      <div class="grid grid-flow-row-dense grid-cols-4 gap-2">
+        <div class="size-32 rounded bg-purple-400"></div>
+        <div class="size-32 rounded bg-purple-400"></div>
+        <div class="size-32 rounded bg-purple-400"></div>
+        <div class="size-32 rounded bg-purple-400"></div>
+        <!-- nested grid -->
+        <div
+          class="col-span-2 col-end-4 grid size-32 grid-cols-subgrid rounded bg-green-400"
+        >
+          <div class="flex items-center justify-center">
+            <div class="grid grid-cols-2 grid-rows-2 gap-2">
+              <div class="size-5 bg-amber-600"></div>
+              <div class="size-5 bg-amber-600"></div>
+              <div class="size-5 bg-amber-600"></div>
+              <div class="size-5 bg-amber-600"></div>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <div class="size-32 rounded bg-purple-400"></div>
+        <div class="size-32 rounded bg-purple-400"></div>
+        <div class="size-32 rounded bg-purple-400"></div>
+      </div>
+    </div>
+
+    <!-- GRID AUTO -->
+    <h1 class="text-center">GRID AUTO</h1>
+    <div class="flex justify-center p-2">
+      <div class="grid grid-flow-row grid-cols-3 gap-1">
+        <!-- 
+          - grid-cols-3 → artinya 3 kolom per baris.
+            grid-flow-row (default) → item ditaruh row by row.
+            grid-flow-row-dense: untuk membuat kerapatan grid (sehabis digeser2)
+        -->
+        <div class="size-20 rounded-lg bg-green-300">1</div>
+        <div class="size-20 rounded-lg bg-green-300">2</div>
+        <div class="size-20 rounded-lg bg-green-300">3</div>
+        <div class="size-20 rounded-lg bg-green-300">4</div>
+        <div class="size-20 rounded-lg bg-green-300">5</div>
+      </div>
+    </div>
+
+    <div class="flex justify-center p-2">
+      <div class="mt-5 grid grid-flow-col grid-rows-3 gap-1">
+        <!-- 
+          - grid-rows-3 → artinya 3 baris per kolom.
+            grid-flow-col → item ditaruh column by column.
+            grid-flow-col-dense: untuk membuat kerapatan grid
+        -->
+        <div class="size-20 rounded-lg bg-green-300">1</div>
+        <div class="size-20 rounded-lg bg-green-300">2</div>
+        <div class="size-20 rounded-lg bg-green-300">3</div>
+        <div class="size-20 rounded-lg bg-green-300">4</div>
+        <div class="size-20 rounded-lg bg-green-300">5</div>
+      </div>
+    </div>
+
+    <!-- GAP -->
+    <!-- 
+      gap: kasih jarak 2 sisi
+      gap-x-<num>: jarak kiri -> kanan
+      gap-y-<num>: jarak atas -> bawah
+     -->
+    <h1 class="text-center">GAP</h1>
+    <div class="flex justify-center">
+      <div class="grid grid-cols-2 grid-rows-2 gap-x-2 gap-y-2">
+        <div class="size-20 rounded bg-amber-300 text-center">01</div>
+        <div class="size-20 rounded bg-amber-300 text-center">02</div>
+        <div class="size-20 rounded bg-amber-300 text-center">03</div>
+        <div class="size-20 rounded bg-amber-300 text-center">04</div>
+      </div>
+    </div>
+
+    <!-- JUSTIFY CONTENT -->
+    <!-- 
+      1. justify-start: semuanya dikiri
+      2. ...-center: semuanya ketengah
+      3. ...-end: semuanya dikanan
+      4. ...-evenly: semua dikasih jeda yg sama
+      5. ...-around: element antar lainnya di gap x2
+      6. ...-between: semua element berjarak & horizontal nya mentok
+      7. ...-stretch: agar element grid tertentu bisa melar
+
+      note: -safe: kalo content besar agar ga kepotong
+     -->
+
+    <!-- JUSTIFY ITEMS -->
+    <!-- 
+      1. start: kontent dikiri
+      2. end: konten dikanan
+      3. center: kontent ditengah
+      4. stretch: kalo konten ga dikasih ukuran bisa melar
+     -->
+    <h1 class="text-center">JUSTIFY ITEMS</h1>
+    <div class="flex justify-center">
+      <div class="grid w-[300px] justify-items-start border-2 border-black p-2">
+        <div class="size-20 rounded bg-amber-300 text-center">01</div>
+      </div>
+    </div>
+
+    <!-- JUSTIFY SELF -->
+    <!-- 
+      sama kaya justify items cuman ini per content bisa diatur
+     -->
+    <h1 class="text-center">JUSTIFY SELF</h1>
+    <div class="flex justify-center">
+      <div
+        class="grid w-[300px] grid-cols-3 justify-items-center border-2 border-black p-2"
+      >
+        <div class="size-20 rounded bg-amber-300 text-center">01</div>
+        <div class="size-20 justify-self-end rounded bg-amber-300 text-center">
+          01
+        </div>
+        <div class="size-20 rounded bg-amber-300 text-center">01</div>
+      </div>
+    </div>
+
+    <!-- ALIGN -->
+    <!-- 
+      untuk membuat semua element berjajar dan berkumpul antara baris / kolom
+
+      1. content-center: untuk centering konten, dn seterusnya mirip justify content fungsi2 nya
+     -->
+    <h1 class="text-center">ALIGN</h1>
+    <div class="flex justify-center">
+      <div
+        class="grid h-[150px] w-[300px] grid-cols-3 content-center items-end justify-items-center border-2 border-black p-1"
+      >
+        <div class="size-20 bg-amber-300 text-center">01</div>
+        <div class="size-20 bg-amber-300 text-center">02</div>
+        <div class="size-20 bg-amber-300 text-center">03</div>
+      </div>
+    </div>
+
+    <!-- ALIGN ITEMS & SELF -->
+    <!-- Items: untuk membuat semua item sejajar 1 sama lain walaupun ukuran nya gasama -->
+    <!-- Self: untuk membuat individual adjust ke salah satu kontainer -->
+    <h1 class="text-center">ALIGN ITEMS</h1>
+    <div class="flex justify-center">
+      <div
+        class="flex h-[150px] w-[300px] items-center gap-2 border border-black"
+      >
+        <div class="size-11 self-start bg-pink-400 text-center">01</div>
+        <div class="size-16 bg-pink-400 text-center">02</div>
+        <div class="size-20 bg-pink-400 text-center">03</div>
+      </div>
+    </div>
+
+    <!-- PLACE -->
+    <!-- 
+      1. place-content: untuk kontrol konten dari sudut Y
+      2. place-items: untuk kontrol konten dari sudut X
+      3. place-self: untuk kontrol individual konten
+     -->
+    <h1 class="text-center">PLACE</h1>
+    <div class="flex justify-center">
+      <div
+        class="grid h-[200px] w-[300px] grid-cols-2 place-content-center place-items-end gap-2 border bg-green-200 p-2"
+      >
+        <div class="size-15 place-self-start bg-amber-300 text-center">A</div>
+        <div class="size-15 place-self-center bg-amber-300 text-center">B</div>
+        <div class="size-15 bg-amber-300 text-center">C</div>
+        <div class="size-15 bg-amber-300 text-center">D</div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind Layout</title>
+    <link rel="stylesheet" href="../tailwinds/output.css" />
+  </head>
+  <body class="mb-4 bg-blue-500">
+    <!-- aspect ratio -->
+    <!-- 
+    angka pertama adalah lebar dan angka kedua adalah tinggi
+    contoh: aspect-[16/9] artinya lebar 16 dan tinggi 9
+      1. aspect-[1/1] artinya lebar dan tinggi sama
+      2. aspect-[4/3] artinya lebar 4 dan tinggi 3
+      3. aspect-[16/9] artinya lebar 16 dan tinggi 9
+     -->
+    <h1 class="text-center">ASPECT RATIO</h1>
+    <img class="aspect-20/4" src="../assets/banner.gif" alt="gif assets" />
+
+    <!-- columns -->
+    <!-- 
+    dipakai untuk membuat columns & juga harus pake lebar / tinggi di tag nya
+    contoh: columns-{ number | auto | custom | [value] }
+    -->
+    <h1 class="text-center">COLUMNS</h1>
+    <div class="columns-3 border border-black p-4 text-center">
+      <img class="aspect-video" src="../assets/banner.gif" alt="" />
+      <img class="aspect-9/16" src="../assets/banner.gif" alt="" />
+      <img class="aspect-3/4" src="../assets/banner.gif" alt="" />
+    </div>
+
+    <!-- break -->
+    <!-- 
+      1. break-after: di kontent berikutnya paksa untuk bikin kolom baru
+      2. break-before: bikin kolom baru dan melewati kolom sebelumnya
+      3. break-inside-avoid: jika kontent sudah paling akhir tidak terpotong ke kolom berikutnya
+                            jadi biar kontent itu full
+     -->
+    <h1 class="text-center">BREAK</h1>
+    <div class="columns-3 gap-4 overflow-hidden p-4">
+      <div class="h-40 break-after-column bg-red-300">Box 1</div>
+      <div class="h-40 bg-blue-300">Box 2</div>
+      <div class="h-40 bg-green-300">Box 3</div>
+      <div class="h-40 break-before-column bg-yellow-300">
+        Break Before (mulai kolom baru)
+      </div>
+      <div class="h-40 bg-purple-300">Box 5</div>
+    </div>
+
+    <!-- break decoration -->
+    <h1 class="text-center">BREAK DECORATION</h1>
+    <div class="mt-3 text-center">
+      <p
+        class="inline bg-amber-500 box-decoration-slice p-2 text-2xl font-bold"
+      >
+        Break <br />
+        Slice
+      </p>
+      <div class="my-6"></div>
+      <p
+        class="inline bg-amber-500 box-decoration-clone p-2 text-2xl font-bold"
+      >
+        Break <br />
+        Clone
+      </p>
+    </div>
+
+    <!-- display -->
+    <!-- 
+      1. inline: untuk membuat element jadi sejajar (gbisa dikasih height & width)
+      2. block: untuk membuat element full width
+      3. inline-block: untuk membuat element sejajar (bisa diatur height & widht nya)
+      4. flow-root: untuk membuat block content (biasa untuk wrap element)
+      5. flex: untuk membuat element sejajar 
+      6. inline-flex: supaya bisa behavior flex di inline
+      7. grid: untuk membuat petak2
+      8. grid-inline: untuk bikin petak2 tapi menyesuaikan isi konten
+     -->
+    <h1 class="mt-3 text-center">DISPLAY</h1>
+    <div class="m-4">
+      <div class="flow-root">
+        <div class="my-4">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Omnis
+          corrupti nemo fuga, impedit non quos necessitatibus sint sed, ea
+          aliquam minima, unde tempora voluptatibus quis possimus neque
+          veritatis corporis nulla. Inventore facilis assumenda ducimus illum
+          cumque eos, rerum quos autem ipsum tempore dolorem voluptatibus beatae
+          excepturi exercitationem magni fuga nam vel possimus atque aspernatur
+          aliquid voluptates, nesciunt laboriosam? Dolor, fuga?
+        </div>
+      </div>
+
+      <div class="flow-root">
+        <div class="my-4">
+          Lorem ipsum, dolor sit amet consectetur adipisicing elit. Omnis
+          corrupti nemo fuga, impedit non quos necessitatibus sint sed, ea
+          aliquam minima, unde tempora voluptatibus quis possimus neque
+          veritatis corporis nulla. Inventore facilis assumenda ducimus illum
+          cumque eos, rerum quos autem ipsum tempore dolorem voluptatibus beatae
+          excepturi exercitationem magni fuga nam vel possimus atque aspernatur
+          aliquid voluptates, nesciunt laboriosam? Dolor, fuga?
+        </div>
+      </div>
+    </div>
+
+    <!-- OVERSCROLL BEHAVIOR -->
+    <!-- 
+      1. overscroll-auto: ketika ada kontent scroll di dalam scroll dan itu habis maka geser ke parentnya
+      2. ...-contain: ketika scroll yg didalem itu abis dia ga akan geser ke parentnya
+      3. ...-none: ketika scroll yg didalem abis ga ngelakuin apa2
+     -->
+    <div class="h-40 w-60 overflow-y-scroll overscroll-contain border">
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+      <p>Konten panjang...</p>
+    </div>
+
+    <!-- 
+      float: untuk membuat gambar membelah tulisan 
+      clear: untuk membuat text bersih 
+      clear analogi:
+        clear-left: “jangan ada float di sebelah kiriku, kalau ada, aku turun ke bawahnya.”
+    -->
+    <h1 class="text-center">FLOAT</h1>
+    <div class="bg-green-200 p-4">
+      <img
+        src="../assets/banner.gif"
+        width="150px"
+        alt="gif"
+        class="float-left mr-2"
+      />
+      <img
+        src="../assets/banner.gif"
+        width="250px"
+        alt="gif"
+        class="float-right ml-2"
+      />
+      <p class="clear-right">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Non ea
+        dignissimos eligendi doloremque, vel aperiam cupiditate dolorem sint
+        maiores eum temporibus quaerat incidunt, suscipit voluptatum pariatur
+        placeat laboriosam ipsa! Eos. Soluta quis assumenda pariatur tempora
+        nisi sapiente molestias saepe ad aut natus a sequi laboriosam suscipit
+        dicta, molestiae dolorum consequatur repudiandae necessitatibus ducimus
+        nulla voluptate illo? Doloremque sit error temporibus. Possimus aperiam
+        ducimus sed, unde in praesentium accusamus impedit dolore nulla neque
+        culpa recusandae ipsam perspiciatis magni totam eum eius rerum. Error,
+        facere beatae fugit veniam quam nisi ea est. Cum nisi esse praesentium
+        velit maxime ipsum eveniet consequatur nostrum beatae, libero rem ullam
+        voluptatum necessitatibus nam quam, assumenda voluptas magnam asperiores
+        sunt dignissimos suscipit molestias cupiditate similique veniam. Hic.
+        Fugiat fuga ex nulla, necessitatibus voluptate dolore tempora deleniti
+        hic ipsum asperiores cumque quos cum, molestias incidunt culpa? Magnam
+        consectetur doloribus tempora quas, corporis laudantium quia aliquid
+        modi ipsam et.
+      </p>
+    </div>
+
+    <!-- OBJECT FIT -->
+    <h1 class="text-center">OBJECT FIT</h1>
+    <div class="flex justify-center gap-4">
+      <!-- Contain -->
+      <img
+        class="h-32 w-32 border object-contain"
+        src="https://picsum.photos/300/200"
+        alt="Contain Image"
+      />
+
+      <!-- Cover -->
+      <img
+        class="h-32 w-32 border object-cover"
+        src="https://picsum.photos/300/200"
+        alt="Cover Image"
+      />
+
+      <!-- Fill -->
+      <img
+        class="h-32 w-48 border object-fill"
+        src="https://picsum.photos/300/200"
+        alt="Fill Image"
+      />
+    </div>
+
+    <h1 class="text-center">OBJECT POSITION</h1>
+    <div class="mx-auto flex w-80 justify-center border border-black p-2">
+      <img
+        class="size-24 rounded object-cover object-top-left"
+        src="../assets/IMG_20250525_173532_461.webp"
+        alt=""
+      />
+    </div>
+
+    <!-- 
+      overflow: untuk mengatasi masalah content keluar batas
+      1. overflow-auto: bisa scrol disumbu x dan y
+      2. ...-hidden: untuk menghilangkan kelebihan content
+      3. ...-visible: untuk memunculkan konten berlebih
+     -->
+    <h1 class="text-center">OVERFLOW</h1>
+    <div class="mx-auto h-20 w-40 overflow-x-scroll border border-black">
+      <div class="w-[300px] bg-blue-200">Konten panjang ke kanan 👉</div>
+    </div>
+
+    <!-- POSITION -->
+    <!-- 
+      1. static: semua susunan normal
+      2. relative: bisa digeser posisinya & posisinya masih dihitung
+      3. absolute: bisa digeser dari si parent nya, kalo ga ada parent masuknya ke body 
+          & child posisinya dianggap hilang
+      4. fixed: posisinya selalu diam ditempat
+      5. sticky: element nya jadi lengket sampai parent nya selesai
+     -->
+    <!-- Static -->
+    <h1 class="text-center">POSITION</h1>
+    <div class="static bg-blue-200 p-4">
+      Static (default) - ikut alur dokumen
+    </div>
+
+    <!-- Relative -->
+    <div class="relative bg-green-200 p-4">
+      Relative (bisa digeser)
+      <div class="relative top-4 left-6 w-fit bg-green-400 p-2">
+        Child (geser 16px, tapi ruang aslinya tetap ada)
+      </div>
+    </div>
+
+    <!-- Absolute -->
+    <div class="relative h-32 bg-gray-200 p-4">
+      Container (relative)
+      <div class="absolute top-2 right-2 bg-red-300 p-2">
+        Absolute (posisi bebas di pojok container)
+      </div>
+    </div>
+
+    <!-- Fixed -->
+    <div class="fixed right-4 bottom-4 bg-yellow-200 p-3 shadow-lg">
+      Fixed (selalu nempel di kanan bawah layar)
+    </div>
+
+    <!-- Sticky -->
+    <div class="h-40 overflow-y-scroll border">
+      <div class="sticky top-0 bg-pink-300 p-2">Sticky Header</div>
+      <p class="p-2">Scroll isi ini ke bawah...</p>
+      <p class="p-2">Isi...</p>
+      <div class="sticky top-0 bg-pink-300 p-2">Sticky juga</div>
+      <p class="p-2">Isi...</p>
+      <p class="p-2">Isi...</p>
+      <p class="p-2">Isi...</p>
+      <p class="p-2">Isi...</p>
+    </div>
+
+    <!-- ADJUST POSITION -->
+    <!-- 
+      1. inset: hanya bekernya dengan ukuran yang ditentukan (gabisa pake size)
+      2. top-{ukuran margin}: angka itu untuk ukuran margin
+     -->
+    <h1 class="text-center">ADJUST POSITION</h1>
+    <div class="flex justify-center">
+      <div class="grid grid-cols-3 grid-rows-3 gap-2 p-2">
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute top-0 left-0 flex size-20 items-center justify-center rounded bg-purple-500"
+          >
+            01
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute inset-x-0 top-0 flex h-20 items-center justify-center rounded bg-purple-500"
+          >
+            02
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute top-0 right-0 flex size-20 items-center justify-center rounded bg-purple-500"
+          >
+            03
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute inset-y-0 left-0 flex w-20 items-center justify-center rounded bg-purple-500"
+          >
+            04
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute inset-0 flex items-center justify-center rounded bg-purple-500"
+          >
+            05
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute inset-y-0 right-0 flex w-20 items-center justify-center rounded bg-purple-500"
+          >
+            06
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute bottom-0 left-0 flex size-20 items-center justify-center rounded bg-purple-500"
+          >
+            04
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute inset-x-0 bottom-0 flex h-20 items-center justify-center rounded bg-purple-500"
+          >
+            05
+          </div>
+        </div>
+
+        <div class="relative size-40 rounded bg-amber-200">
+          <div
+            class="absolute right-0 bottom-0 flex size-20 items-center justify-center rounded bg-purple-500"
+          >
+            06
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- VISIBILITY -->
+    <!-- 
+      1. visible: wujud nya ada
+      2. invisible: wujudnya ga ada tapi tempatnya masih ada
+      3. collapse: wujudnya ga ada dan juga tempatnya ga ada
+     -->
+    <h1 class="text-center">VISIBILITY</h1>
+    <div class="mt-5 flex justify-center gap-2.5">
+      <div
+        class="visible flex size-40 items-center justify-center rounded bg-amber-400"
+      >
+        01
+      </div>
+      <div
+        class="invisible flex size-40 items-center justify-center rounded bg-amber-400"
+      >
+        02
+      </div>
+      <div
+        class="collapse flex size-40 items-center justify-center rounded bg-amber-400"
+      >
+        03
+      </div>
+    </div>
+
+    <!-- Z-INDEX -->
+    <!-- untuk membuat element saling bertumpukan -->
+    <h1 class="mt-10 mb-5 text-center">Z-INDEX</h1>
+    <div class="flex justify-center">
+      <div
+        class="z-10 flex size-20 items-center justify-center rounded-full border-2 border-black bg-purple-500 text-white"
+      >
+        01
+      </div>
+      <div
+        class="z-20 -ml-5 flex size-20 items-center justify-center rounded-full border-2 border-black bg-purple-500 text-white"
+      >
+        02
+      </div>
+      <div
+        class="z-30 -ml-5 flex size-20 items-center justify-center rounded-full border-2 border-black bg-purple-500 text-white"
+      >
+        03
+      </div>
+      <div
+        class="z-40 -ml-5 flex size-20 items-center justify-center rounded-full border-2 border-black bg-purple-500 text-white"
+      >
+        04
+      </div>
+    </div>
+  </body>
+</html>

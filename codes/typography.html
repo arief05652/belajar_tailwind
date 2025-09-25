@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typography</title>
+    <link rel="stylesheet" href="../tailwinds/output.css" />
+  </head>
+  <body class="bg-blue-400 py-3">
+    <!-- FONT FAMILY -->
+    <h1 class="text-center">FONT FAMILY</h1>
+    <div class="my-3 flex justify-center">
+      <div
+        class="flex h-40 w-[200px] flex-col items-center justify-center rounded bg-green-200 p-3"
+      >
+        <p class="font-sans text-2xl">font-sans</p>
+        <p class="font-serif text-2xl">font-serif</p>
+        <p class="font-mono text-2xl">font-mono</p>
+        <p class="font-bitcount text-2xl">font-mono</p>
+      </div>
+    </div>
+
+    <!-- FONT SIZE -->
+    <!-- 
+      1. text-...: untuk mengatur size
+        contoh: text-sm: untuk set ukuran text ke sm breakpoint
+     -->
+    <h1 class="text-center">FONT SIZE</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex justify-center rounded bg-green-200 p-3">
+        <h1 class="text-sm">FONT SIZE</h1>
+      </div>
+    </div>
+
+    <!-- FONT SMOOTHING -->
+    <!-- 
+      untuk merubah teksture text
+      1. antialiased: untuk membuat text jadi halus
+      2. subpixel-antialiased: untuk membuat text jadi lebih tajam
+     -->
+    <h1 class="text-center">FONT SMOOTHING</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex flex-col rounded bg-green-200 p-3">
+        <h1 class="text-center text-2xl antialiased">ANTIALIASED</h1>
+        <h1 class="text-center text-2xl subpixel-antialiased">
+          SUBPIXEL-ANTIALIASED
+        </h1>
+      </div>
+    </div>
+
+    <!-- FONT STYLE -->
+    <h1 class="text-center">FONT STYLE</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex flex-col rounded bg-green-200 p-3">
+        <h1 class="text-center text-2xl italic">italic</h1>
+        <h1 class="text-center text-2xl not-italic">not-italic</h1>
+      </div>
+    </div>
+
+    <!-- FONT WEIGHT -->
+    <!-- untuk menebalkan text -->
+    <h1 class="text-center">FONT WEIGHT</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex flex-col rounded bg-green-200 p-3">
+        <h1 class="text-center text-2xl font-light">light</h1>
+        <h1 class="text-center text-2xl font-normal">normal</h1>
+        <h1 class="text-center text-2xl font-medium">medium</h1>
+        <h1 class="text-center text-2xl font-semibold">semibold</h1>
+        <h1 class="text-center text-2xl font-bold">bold</h1>
+      </div>
+    </div>
+
+    <!-- FONT STRETCH -->
+    <!--
+      untuk kerapatan text
+      contoh: pake persentase (font-stretch-50%)
+     -->
+    <h1 class="text-center">FONT STRETCH</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex flex-col rounded bg-green-200 p-3">
+        <p class="text-center text-2xl font-stretch-condensed">
+          The quick brown fox jumps over the lazy dog.
+        </p>
+        <p class="text-center text-2xl font-stretch-expanded">
+          The quick brown fox jumps over the lazy dog.
+        </p>
+      </div>
+    </div>
+
+    <!-- LETTER SPACING -->
+    <!-- untuk memberi jarak antar huruf -->
+    <h1 class="text-center">LETTER SPACING</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex flex-col rounded bg-green-200 p-3">
+        <p class="text-center tracking-tight">
+          The quick brown fox jumps over the lazy dog.
+        </p>
+        <p class="text-center tracking-normal">
+          The quick brown fox jumps over the lazy dog.
+        </p>
+        <p class="text-center tracking-wide">
+          The quick brown fox jumps over the lazy dog.
+        </p>
+      </div>
+    </div>
+
+    <!-- LINE CLAMP -->
+    <!-- untuk memotong text otomatis dan selebihnya diganti elipsis -->
+    <h1 class="text-center">LINE CLAMP</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex w-[320px] flex-col rounded bg-green-200 p-3">
+        <p class="line-clamp-2 text-center">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam
+          molestiae, debitis ad illum ipsam in nam quia veniam velit quasi
+          inventore dolores a nisi sequi reprehenderit sapiente, cum quo sunt.
+        </p>
+      </div>
+    </div>
+
+    <!-- LINE HEIGHT -->
+    <!--
+      untuk text biar besar
+      1. text-sm: small screen
+      2, text-[100px]: custom size
+
+      jarak antar baris text: leading-5 (20px)
+     -->
+    <h1 class="text-center">LINE HEIGHT</h1>
+    <div class="my-3 flex justify-center">
+      <div class="inline-flex w-[320px] flex-col rounded bg-green-200 p-3">
+        <p class="line-clamp-2 text-center text-[20px]">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam
+          molestiae, debitis ad illum ipsam in nam quia veniam velit quasi
+          inventore dolores a nisi sequi reprehenderit sapiente, cum quo sunt.
+        </p>
+        <hr />
+        <p class="line-clamp-2 text-center leading-5">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit. Totam
+          molestiae, debitis ad illum ipsam in nam quia veniam velit quasi
+          inventore dolores a nisi sequi reprehenderit sapiente, cum quo sunt.
+        </p>
+      </div>
+    </div>
+
+    <!-- LIST STYLE POSITION -->
+    <!-- 
+      list-inside: untuk list sejajar dengan bullets 
+      list-outside: untuk list sejajar dengan konten 
+     -->
+
+    <!-- LIST STYLE TYPE -->
+    <h1 class="text-center">LIST STYLE TYPE</h1>
+    <div class="my-3 flex justify-center">
+      <div class="h-[200px] w-[320px] rounded bg-green-200 p-3">
+        <p>ini contoh inside sekalian "list style type disc"</p>
+        <ul class="list-inside list-disc">
+          <li>sdjasdjasnd</li>
+          <li>asjdnasjdas</li>
+        </ul>
+        <hr class="my-3" />
+        <p>ini contoh outside sekalian "list style type decimal"</p>
+        <ol class="list-outside list-decimal">
+          <li>sdjasdjasnd</li>
+          <li>asjdnasjdas</li>
+        </ol>
+      </div>
+    </div>
+
+    <!-- TEXT ALIGN -->
+    <!-- 
+      untuk mengatur posisi text
+      1. text-left: text ke kiri
+      2. ...-center: text ke tengah
+      3. ...-right: text ke kanan
+      4. ...-justify: text rata kanan kiri
+     -->
+    <h1 class="text-center">TEXT ALIGN</h1>
+    <div class="my-3 flex justify-center">
+      <div
+        class="flex h-[200px] w-[320px] flex-col justify-around rounded bg-green-200 p-3"
+      >
+        <p class="line-clamp-2 bg-amber-200 p-1 text-left">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+          expedita nobis aut eveniet, quae sit quas aliquam dolorum voluptates
+          commodi impedit? Minus distinctio fugit aut harum maxime, ea rerum
+          quo!
+        </p>
+        <p class="line-clamp-2 bg-amber-200 p-1 text-center">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+          expedita nobis aut eveniet, quae sit quas aliquam dolorum voluptates
+          commodi impedit? Minus distinctio fugit aut harum maxime, ea rerum
+          quo!
+        </p>
+        <p class="line-clamp-2 bg-amber-200 p-1 text-right">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+          expedita nobis aut eveniet, quae sit quas aliquam dolorum voluptates
+          commodi impedit? Minus distinctio fugit aut harum maxime, ea rerum
+          quo!
+        </p>
+      </div>
+    </div>
+
+    <!--  -->
+  </body>
+</html>

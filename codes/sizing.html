@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sizing</title>
+    <link rel="stylesheet" href="../tailwinds/output.css" />
+  </head>
+  <body class="bg-green-300">
+    <!-- 
+      1. full: 100% -> menuhin konten bisa lebar / tinggi
+      2. screen: 100vw -> menuhin konten jadi lebar
+      3. min: min-content -> konten ga bisa lebih kecil dari ini
+      4. max: max-content -> konten ga bisa lebih besar dari ini
+      5, fit: fit-content -> selalu menyesuaikan konten
+      6. dvh: (dynamic view height) ketika di scroll dia akan selalu sama di semua device
+              tidak akan ada kendala ketutupan layout browser
+      7. dvw: (dynamic view width) ketika di scroll dia akan selalu sama di semua device
+              tidak akan ada kendala ketutupan layout browser
+      
+
+    -->
+
+    <!-- WIDTH -->
+    <!-- untuk memberikan lebar pada konten -->
+    <h1 class="my-3 text-center">WIDTH</h1>
+    <div class="flex justify-center">
+      <div
+        class="flex h-[150px] w-[400px] flex-col justify-around rounded-lg bg-amber-200 p-1"
+      >
+        <div class="h-[20px] w-full rounded-lg bg-blue-200">
+          <div class="flex w-28 justify-center rounded-lg bg-blue-400 px-1">
+            w-10
+          </div>
+        </div>
+        <div class="h-[20px] w-full rounded-lg bg-blue-200">
+          <div class="flex w-36 justify-center rounded-lg bg-blue-400 px-1">
+            w-36
+          </div>
+        </div>
+        <div class="h-[20px] w-full rounded-lg bg-blue-200">
+          <div class="flex w-48 justify-center rounded-lg bg-blue-400 px-1">
+            w-48
+          </div>
+        </div>
+        <div class="h-[20px] w-full rounded-lg bg-blue-200">
+          <div class="flex w-72 justify-center rounded-lg bg-blue-400 px-1">
+            w-72
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MIN & MAX WIDTH or HEIGHT are same -->
+    <!-- 
+      1. min: untuk memberikan minimum lebar pada konten
+      2. max: untuk memberikan maximum lebar pada konten
+     -->
+    <h1 class="my-3 text-center">MIN & MAX WIDTH</h1>
+    <div class="flex justify-center">
+      <div
+        class="flex h-[200px] w-[100px] flex-col justify-around rounded-lg bg-amber-200 p-2"
+      >
+        <div class="h-[20px] w-full bg-blue-200">
+          <div class="h-[20px] min-w-40 rounded-lg bg-blue-400 text-center">
+            min-w-40
+          </div>
+        </div>
+        <div class="h-[20px] w-full bg-blue-200">
+          <div class="h-[20px] min-w-56 rounded-lg bg-blue-400 text-center">
+            min-w-56
+          </div>
+        </div>
+        <div class="h-[20px] w-full bg-blue-200">
+          <div class="h-[20px] min-w-72 rounded-lg bg-blue-400 text-center">
+            min-w-72
+          </div>
+        </div>
+        <div class="h-[20px] w-full bg-blue-200">
+          <div class="h-[20px] min-w-96 rounded-lg bg-blue-400 text-center">
+            min-w-96
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
